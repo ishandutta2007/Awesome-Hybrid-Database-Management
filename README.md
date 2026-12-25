@@ -48,82 +48,82 @@ The global Database-as-a-Service (DBaaS) and cloud database management market is
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Supabase (`supabase/supabase`)](https://github.com/supabase/supabase)** [![GitHub stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
+- **[Supabase (`supabase/supabase`)](https://github.com/supabase/supabase)** [![GitHub_Stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
   Apache-2.0 open-source Postgres development platform providing a full-featured managed database experience with auth, instant APIs, edge functions, and realtime subscriptions.
 
-- **[DBeaver (`dbeaver/dbeaver`)](https://github.com/dbeaver/dbeaver)** [![GitHub stars](https://img.shields.io/github/stars/dbeaver/dbeaver?style=social&color=white)](https://github.com/dbeaver/dbeaver/stargazers)  
+- **[DBeaver (`dbeaver/dbeaver`)](https://github.com/dbeaver/dbeaver)** [![GitHub_Stars](https://img.shields.io/github/stars/dbeaver/dbeaver?style=social&color=white)](https://github.com/dbeaver/dbeaver/stargazers)  
   Apache-2.0 universal open-source database administration, schema inspection, query profiling, and backup management workbench across hybrid SQL and NoSQL fleets.
 
-- **[ClickHouse (`ClickHouse/ClickHouse`)](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse (`ClickHouse/ClickHouse`)](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   Apache-2.0 high-performance column-oriented SQL database management system for real-time analytics, distributed query execution, and hybrid cloud/on-prem deployments.
 
-- **[TiDB (`pingcap/tidb`)](https://github.com/pingcap/tidb)** [![GitHub stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers)  
+- **[TiDB (`pingcap/tidb`)](https://github.com/pingcap/tidb)** [![GitHub_Stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers)  
   Apache-2.0 open-source distributed NewSQL HTAP database compatible with MySQL protocol delivering elastic horizontal scaling, Raft consensus high availability, and real-time analytics.
 
-- **[CockroachDB (`cockroachdb/cockroach`)](https://github.com/cockroachdb/cockroach)** [![GitHub stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
+- **[CockroachDB (`cockroachdb/cockroach`)](https://github.com/cockroachdb/cockroach)** [![GitHub_Stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
   Cloud-native distributed SQL database engineered for global consistency, automated sharding, multi-region survivability, and PostgreSQL wire compatibility.
 
-- **[Neon (`neondatabase/neon`)](https://github.com/neondatabase/neon)** [![GitHub stars](https://img.shields.io/github/stars/neondatabase/neon?style=social&color=white)](https://github.com/neondatabase/neon/stargazers)  
+- **[Neon (`neondatabase/neon`)](https://github.com/neondatabase/neon)** [![GitHub_Stars](https://img.shields.io/github/stars/neondatabase/neon?style=social&color=white)](https://github.com/neondatabase/neon/stargazers)  
   Apache-2.0 serverless PostgreSQL separating storage and compute to deliver instant database branching, autoscaling, scale-to-zero, and bottomless S3-backed storage.
 
-- **[Vitess (`vitessio/vitess`)](https://github.com/vitessio/vitess)** [![GitHub stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
+- **[Vitess (`vitessio/vitess`)](https://github.com/vitessio/vitess)** [![GitHub_Stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
   CNCF graduated Apache-2.0 database clustering and horizontal sharding system for MySQL (powering PlanetScale, Slack, and YouTube) providing connection pooling, query routing, and online schema changes.
 
-- **[Citus (`citusdata/citus`)](https://github.com/citusdata/citus)** [![GitHub stars](https://img.shields.io/github/stars/citusdata/citus?style=social&color=white)](https://github.com/citusdata/citus/stargazers)  
+- **[Citus (`citusdata/citus`)](https://github.com/citusdata/citus)** [![GitHub_Stars](https://img.shields.io/github/stars/citusdata/citus?style=social&color=white)](https://github.com/citusdata/citus/stargazers)  
   AGPL-3.0 PostgreSQL extension transforming Postgres into a distributed database capable of horizontal sharding, distributed multi-tenant SaaS scaling, and parallel analytical queries.
 
-- **[FerretDB (`FerretDB/FerretDB`)](https://github.com/FerretDB/FerretDB)** [![GitHub stars](https://img.shields.io/github/stars/FerretDB/FerretDB?style=social&color=white)](https://github.com/FerretDB/FerretDB/stargazers)  
+- **[FerretDB (`FerretDB/FerretDB`)](https://github.com/FerretDB/FerretDB)** [![GitHub_Stars](https://img.shields.io/github/stars/FerretDB/FerretDB?style=social&color=white)](https://github.com/FerretDB/FerretDB/stargazers)  
   Apache-2.0 truly open-source MongoDB alternative translating MongoDB wire-protocol queries into SQL on top of PostgreSQL and SQLite backends.
 
-- **[YugabyteDB (`yugabyte/yugabyte-db`)](https://github.com/yugabyte/yugabyte-db)** [![GitHub stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
+- **[YugabyteDB (`yugabyte/yugabyte-db`)](https://github.com/yugabyte/yugabyte-db)** [![GitHub_Stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
   Apache-2.0 high-performance distributed SQL database built on PostgreSQL wire compatibility and Raft consensus for geo-distributed, active-active multi-region deployments.
 
-- **[CloudNativePG (`cloudnative-pg/cloudnative-pg`)](https://github.com/cloudnative-pg/cloudnative-pg)** [![GitHub stars](https://img.shields.io/github/stars/cloudnative-pg/cloudnative-pg?style=social&color=white)](https://github.com/cloudnative-pg/cloudnative-pg/stargazers)  
+- **[CloudNativePG (`cloudnative-pg/cloudnative-pg`)](https://github.com/cloudnative-pg/cloudnative-pg)** [![GitHub_Stars](https://img.shields.io/github/stars/cloudnative-pg/cloudnative-pg?style=social&color=white)](https://github.com/cloudnative-pg/cloudnative-pg/stargazers)  
   CNCF sandbox Apache-2.0 Kubernetes operator managing the full lifecycle of highly available PostgreSQL clusters with native streaming replication, automated failover, and S3/GCS continuous WAL backups.
 
-- **[Patroni (`patroni/patroni`)](https://github.com/patroni/patroni)** [![GitHub stars](https://img.shields.io/github/stars/patroni/patroni?style=social&color=white)](https://github.com/patroni/patroni/stargazers)  
+- **[Patroni (`patroni/patroni`)](https://github.com/patroni/patroni)** [![GitHub_Stars](https://img.shields.io/github/stars/patroni/patroni?style=social&color=white)](https://github.com/patroni/patroni/stargazers)  
   MIT-licensed industry-standard template for PostgreSQL High Availability using Python and distributed consensus stores (etcd, Consul, ZooKeeper, Kubernetes) to automate leader election and failover.
 
-- **[ProxySQL (`sysown/proxysql`)](https://github.com/sysown/proxysql)** [![GitHub stars](https://img.shields.io/github/stars/sysown/proxysql?style=social&color=white)](https://github.com/sysown/proxysql/stargazers)  
+- **[ProxySQL (`sysown/proxysql`)](https://github.com/sysown/proxysql)** [![GitHub_Stars](https://img.shields.io/github/stars/sysown/proxysql?style=social&color=white)](https://github.com/sysown/proxysql/stargazers)  
   GPL-3.0 high-performance, protocol-aware MySQL proxy delivering read/write query splitting, connection multiplexing, query caching, and transparent failover routing.
 
-- **[Pigsty (`pgsty/pigsty`)](https://github.com/pgsty/pigsty)** [![GitHub stars](https://img.shields.io/github/stars/pgsty/pigsty?style=social&color=white)](https://github.com/pgsty/pigsty/stargazers)  
+- **[Pigsty (`pgsty/pigsty`)](https://github.com/pgsty/pigsty)** [![GitHub_Stars](https://img.shields.io/github/stars/pgsty/pigsty?style=social&color=white)](https://github.com/pgsty/pigsty/stargazers)  
   Apache-2.0 battery-included open-source PostgreSQL distribution and RDS alternative uniting Patroni, Grafana observability, pgBackRest, and 300+ Postgres extensions.
 
-- **[Zalando Postgres Operator (`zalando/postgres-operator`)](https://github.com/zalando/postgres-operator)** [![GitHub stars](https://img.shields.io/github/stars/zalando/postgres-operator?style=social&color=white)](https://github.com/zalando/postgres-operator/stargazers)  
+- **[Zalando Postgres Operator (`zalando/postgres-operator`)](https://github.com/zalando/postgres-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/zalando/postgres-operator?style=social&color=white)](https://github.com/zalando/postgres-operator/stargazers)  
   MIT-licensed battle-tested Kubernetes operator created by Zalando deploying and managing high-availability Patroni-backed PostgreSQL clusters with Spilo and pgBackRest/WAL-G.
 
-- **[pgBackRest (`pgbackrest/pgbackrest`)](https://github.com/pgbackrest/pgbackrest)** [![GitHub stars](https://img.shields.io/github/stars/pgbackrest/pgbackrest?style=social&color=white)](https://github.com/pgbackrest/pgbackrest/stargazers)  
+- **[pgBackRest (`pgbackrest/pgbackrest`)](https://github.com/pgbackrest/pgbackrest)** [![GitHub_Stars](https://img.shields.io/github/stars/pgbackrest/pgbackrest?style=social&color=white)](https://github.com/pgbackrest/pgbackrest/stargazers)  
   MIT-licensed reliable, high-performance PostgreSQL backup and restore engine supporting parallel compression, incremental/differential backups, S3/GCS/Azure object storage, and PITR.
 
-- **[PgBouncer (`pgbouncer/pgbouncer`)](https://github.com/pgbouncer/pgbouncer)** [![GitHub stars](https://img.shields.io/github/stars/pgbouncer/pgbouncer?style=social&color=white)](https://github.com/pgbouncer/pgbouncer/stargazers)  
+- **[PgBouncer (`pgbouncer/pgbouncer`)](https://github.com/pgbouncer/pgbouncer)** [![GitHub_Stars](https://img.shields.io/github/stars/pgbouncer/pgbouncer?style=social&color=white)](https://github.com/pgbouncer/pgbouncer/stargazers)  
   ISC-licensed ultra-lightweight, high-concurrency connection pooler for PostgreSQL reducing memory overhead and protecting database primaries from connection storms.
 
-- **[Autobase (`vitabaks/autobase`)](https://github.com/vitabaks/autobase)** [![GitHub stars](https://img.shields.io/github/stars/vitabaks/autobase?style=social&color=white)](https://github.com/vitabaks/autobase/stargazers)  
+- **[Autobase (`vitabaks/autobase`)](https://github.com/vitabaks/autobase)** [![GitHub_Stars](https://img.shields.io/github/stars/vitabaks/autobase?style=social&color=white)](https://github.com/vitabaks/autobase/stargazers)  
   Open-source Ansible-based automated PostgreSQL DBaaS deploying Patroni, pgBackRest, PgBouncer, and HAProxy on bare-metal VMs or cloud instances without Kubernetes.
 
-- **[Crunchy Postgres for Kubernetes (`CrunchyData/postgres-operator`)](https://github.com/CrunchyData/postgres-operator)** [![GitHub stars](https://img.shields.io/github/stars/CrunchyData/postgres-operator?style=social&color=white)](https://github.com/CrunchyData/postgres-operator/stargazers)  
+- **[Crunchy Postgres for Kubernetes (`CrunchyData/postgres-operator`)](https://github.com/CrunchyData/postgres-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/CrunchyData/postgres-operator?style=social&color=white)](https://github.com/CrunchyData/postgres-operator/stargazers)  
   Apache-2.0 declarative Kubernetes Postgres operator featuring automated high availability, pgBackRest disaster recovery, PgBouncer connection pooling, and Prometheus/Grafana monitoring.
 
-- **[WAL-G (`wal-g/wal-g`)](https://github.com/wal-g/wal-g)** [![GitHub stars](https://img.shields.io/github/stars/wal-g/wal-g?style=social&color=white)](https://github.com/wal-g/wal-g/stargazers)  
+- **[WAL-G (`wal-g/wal-g`)](https://github.com/wal-g/wal-g)** [![GitHub_Stars](https://img.shields.io/github/stars/wal-g/wal-g?style=social&color=white)](https://github.com/wal-g/wal-g/stargazers)  
   Apache-2.0 archival and restoration tool written in Go performing fast parallel WAL archiving and PITR to S3, GCS, and Azure for PostgreSQL, MySQL, and MongoDB.
 
-- **[pgAdmin 4 (`pgadmin-org/pgadmin4`)](https://github.com/pgadmin-org/pgadmin4)** [![GitHub stars](https://img.shields.io/github/stars/pgadmin-org/pgadmin4?style=social&color=white)](https://github.com/pgadmin-org/pgadmin4/stargazers)  
+- **[pgAdmin 4 (`pgadmin-org/pgadmin4`)](https://github.com/pgadmin-org/pgadmin4)** [![GitHub_Stars](https://img.shields.io/github/stars/pgadmin-org/pgadmin4?style=social&color=white)](https://github.com/pgadmin-org/pgadmin4/stargazers)  
   PostgreSQL-licensed open-source administration and development platform for PostgreSQL with query profiling, schema management, and server monitoring.
 
-- **[Odyssey (`yandex/odyssey`)](https://github.com/yandex/odyssey)** [![GitHub stars](https://img.shields.io/github/stars/yandex/odyssey?style=social&color=white)](https://github.com/yandex/odyssey/stargazers)  
+- **[Odyssey (`yandex/odyssey`)](https://github.com/yandex/odyssey)** [![GitHub_Stars](https://img.shields.io/github/stars/yandex/odyssey?style=social&color=white)](https://github.com/yandex/odyssey/stargazers)  
   BSD-3-Clause scalable, multi-threaded PostgreSQL connection pooler and request router built for high-concurrency production workloads.
 
-- **[KubeBlocks (`apecloud/kubeblocks`)](https://github.com/apecloud/kubeblocks)** [![GitHub stars](https://img.shields.io/github/stars/apecloud/kubeblocks?style=social&color=white)](https://github.com/apecloud/kubeblocks/stargazers)  
+- **[KubeBlocks (`apecloud/kubeblocks`)](https://github.com/apecloud/kubeblocks)** [![GitHub_Stars](https://img.shields.io/github/stars/apecloud/kubeblocks?style=social&color=white)](https://github.com/apecloud/kubeblocks/stargazers)  
   Apache-2.0 cloud-native database management control plane on Kubernetes unifying lifecycle orchestration, PITR backups, and monitoring across 30+ engines (PostgreSQL, MySQL, MongoDB, Redis, Kafka, ClickHouse).
 
-- **[Kubegres (`reactive-tech/kubegres`)](https://github.com/reactive-tech/kubegres)** [![GitHub stars](https://img.shields.io/github/stars/reactive-tech/kubegres?style=social&color=white)](https://github.com/reactive-tech/kubegres/stargazers)  
+- **[Kubegres (`reactive-tech/kubegres`)](https://github.com/reactive-tech/kubegres)** [![GitHub_Stars](https://img.shields.io/github/stars/reactive-tech/kubegres?style=social&color=white)](https://github.com/reactive-tech/kubegres/stargazers)  
   Apache-2.0 lightweight Kubernetes operator enabling rapid deployment of replicated PostgreSQL primary-replica clusters with automated failover and pg_dump backups.
 
-- **[Percona Everest (`percona/everest`)](https://github.com/percona/everest)** [![GitHub stars](https://img.shields.io/github/stars/percona/everest?style=social&color=white)](https://github.com/percona/everest/stargazers)  
+- **[Percona Everest (`percona/everest`)](https://github.com/percona/everest)** [![GitHub_Stars](https://img.shields.io/github/stars/percona/everest?style=social&color=white)](https://github.com/percona/everest/stargazers)  
   Apache-2.0 open-source private Database-as-a-Service (DBaaS) platform providing a unified web UI and API to provision, scale, and back up PostgreSQL, MySQL, and MongoDB clusters on Kubernetes.
 
-- **[Percona Operators (`percona/percona-server-mongodb-operator`)](https://github.com/percona/percona-server-mongodb-operator)** [![GitHub stars](https://img.shields.io/github/stars/percona/percona-server-mongodb-operator?style=social&color=white)](https://github.com/percona/percona-server-mongodb-operator/stargazers)  
+- **[Percona Operators (`percona/percona-server-mongodb-operator`)](https://github.com/percona/percona-server-mongodb-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/percona/percona-server-mongodb-operator?style=social&color=white)](https://github.com/percona/percona-server-mongodb-operator/stargazers)  
   Apache-2.0 suite of enterprise-grade Kubernetes operators automating sharded MongoDB clusters, Percona XtraDB Cluster (MySQL), and PostgreSQL deployments with automated PITR backups.
 
 ## ⭐ Star History
